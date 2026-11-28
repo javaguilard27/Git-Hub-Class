@@ -84,7 +84,23 @@ a, summary { color: inherit; touch-action: manipulation; -webkit-tap-highlight-c
 .menu a { display: block; padding: 8px 12px; border-radius: 4px; text-decoration: none; }
 .menu a:hover { background: var(--raised); }
 
-/* Hero */
+/* Hero: cool brown, like wet clay or a teak counter in shade */
+.hero {
+  --hero-bg: #3d3532;
+  --hero-text: #efe9e4;
+  --hero-text-2: #c4bab3;
+  --hero-muted: #a69c95;
+  background: var(--hero-bg); color: var(--hero-text);
+}
+.hero .eyebrow, .hero .hero-visual figcaption { color: var(--hero-muted); }
+.hero .lede { color: var(--hero-text-2); }
+.hero .link { color: var(--hero-text); text-decoration-color: rgba(239, 233, 228, 0.3); }
+.hero .link:hover { text-decoration-color: currentColor; }
+.hero .btn { background: var(--hero-text); color: var(--hero-bg); }
+.hero .btn:hover { background: #ffffff; }
+.hero :focus-visible { outline-color: var(--hero-text); }
+.hero .linen { box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25); }
+
 .hero-inner {
   display: grid; grid-template-columns: 1fr 1.25fr; gap: 80px;
   align-items: center; min-height: calc(100svh - 65px);

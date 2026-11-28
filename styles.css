@@ -28,7 +28,7 @@ h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
 ul { list-style: none; }
 a, summary { color: inherit; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 
-.wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.wrap { max-width: 1440px; margin: 0 auto; padding: 0 32px; }
 
 .skip {
   position: absolute; left: 16px; top: -48px;
@@ -86,23 +86,24 @@ a, summary { color: inherit; touch-action: manipulation; -webkit-tap-highlight-c
 
 /* Hero */
 .hero-inner {
-  display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px;
+  display: grid; grid-template-columns: 1fr 1.25fr; gap: 80px;
   align-items: center; min-height: calc(100svh - 65px);
-  padding-top: 48px; padding-bottom: 48px;
+  padding-top: 64px; padding-bottom: 64px;
 }
-.eyebrow { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+.eyebrow { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
 h1 {
-  font: 400 64px/1.04 var(--serif); letter-spacing: -0.03em;
-  text-wrap: balance; max-width: 12ch;
+  font: 400 80px/1.02 var(--serif); letter-spacing: -0.03em;
+  text-wrap: balance; max-width: 11ch;
 }
 .lede { color: var(--text-2); font-size: 18px; line-height: 28px; max-width: 36rem; margin-top: 24px; }
+.hero .lede { font-size: 20px; line-height: 30px; margin-top: 32px; }
 .actions { display: flex; align-items: center; gap: 24px; margin-top: 40px; }
 
 .hero-visual figcaption { color: var(--muted); font-size: 13px; margin-top: 12px; }
 
 /* Linen backdrop: fine warp and weft in one warm tone */
 .linen {
-  aspect-ratio: 5 / 4; border-radius: 16px; overflow: hidden;
+  aspect-ratio: 6 / 5; border-radius: 20px; overflow: hidden;
   display: grid; place-items: center;
   background-color: #e6dccb;
   background-image:
@@ -110,7 +111,7 @@ h1 {
     repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 1px, transparent 1px 4px);
 }
 
-.stack { position: relative; width: 58%; display: grid; }
+.stack { position: relative; width: 60%; display: grid; }
 .fold {
   grid-area: 1 / 1; aspect-ratio: 3 / 2; border-radius: 12px; position: relative;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 12px 24px rgba(31, 27, 22, 0.14);
@@ -196,6 +197,7 @@ dd { font-variant-numeric: tabular-nums; }
   .grid { grid-template-columns: repeat(2, 1fr); }
   .hero-inner, .story-inner, .visit { grid-template-columns: 1fr; gap: 40px; }
   .hero-inner { min-height: 0; padding-top: 64px; }
+  h1 { font-size: 60px; }
 }
 
 /* Phone */
@@ -204,6 +206,7 @@ dd { font-variant-numeric: tabular-nums; }
   .nav-links, .nav .btn-small { display: none; }
   .menu { display: block; }
   h1 { font-size: 40px; }
+  .hero .lede { font-size: 18px; line-height: 28px; margin-top: 24px; }
   h2 { font-size: 28px; }
   .hero-inner { padding-top: 48px; padding-bottom: 64px; }
   .section { padding: 64px 0; }
